@@ -54,7 +54,9 @@ We provide Jupyter Notebooks to demonstrate the workflow.
 
 ## License
 
-This source code is released under the **MIT License**. See `LICENSE` file for details.
+This source code, except for the folder `hygmmsbm_optimized/`, is released under the **MIT License**. See `LICENSE` file for details.
+
+The folder `hygmmsbm_optimized/` contains our optimized implementation of HyGMMSBM (M. Sales-Pardo, A. Mariné-Tena, and R. Guimerà, PNAS 2023). It is based on the original code of HyGMMSBM (https://github.com/seeslab/HyGMMSBM) and is released under the **GNU General Public License v3.0**. See `hygmmsbm_optimized/LICENSE` for details.
 
 # Contact
 - Kazuki Nakajima (https://kazuibasou.github.io)
