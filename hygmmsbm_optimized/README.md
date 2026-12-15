@@ -5,7 +5,7 @@ This folder contains our optimized implementation of the inference algorithm of 
 > M. Sales-Pardo, A. Mariné-Tena, and R. Guimerà, "Hyperedge prediction and the statistical mechanisms of higher-order and lower-order interactions in complex networks," *Proceedings of the National Academy of Sciences* **120**, e2303887120 (2023).
 
 The implementation is a modified version of the original code of HyGMMSBM (`mmsbm.py` in [seeslab/HyGMMSBM](https://github.com/seeslab/HyGMMSBM), commit `9dd48db`).
-We developed it to compare HyGMMSBM with HyperMOSBM (see the README of this repository).
+We developed it to compare HyGMMSBM with HyperMOSBM (see the [README of this repository](../README.md)).
 
 ## What is changed
 
@@ -27,7 +27,7 @@ Like the original code, it is written in Python and uses Numba for just-in-time 
 The computation time and memory required still grow with the number of affinity parameters, C(*K*+*s*−1, *s*) for hyperedges of size *s*.
 The functions `estimate_resources` and `estimate_from_lines` estimate the memory required without building the tables.
 
-## Settings used in our paper
+## Settings used in our comparison
 
 The default arguments of `fit` are the settings that we used:
 
